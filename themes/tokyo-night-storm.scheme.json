@@ -160,6 +160,9 @@
     "--terminal-ansi-bright-blue": "#7aa2f7",
     "--terminal-ansi-bright-magenta": "#bb9af7",
     "--terminal-ansi-bright-cyan": "#7dcfff",
-    "--terminal-ansi-bright-white": "#a9b1d6"
+    "--terminal-ansi-bright-white": "#a9b1d6",
+    // Tokens added to OpenIDEA after 0.1.59; builds that lack them ignore these.
+    "--identifier-under-caret-stripe": "#566b91",
+    "--identifier-under-caret-write-stripe": "#a3576d"
   }
 }

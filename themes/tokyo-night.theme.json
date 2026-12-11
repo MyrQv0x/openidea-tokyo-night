@@ -154,6 +154,10 @@
     "--border-feedback-success": "#556c45",
     "--bg-counter": "#62667e",
     "--fg-counter": "#ffffff",
-    "--bg-progress-track": "#373949"
+    "--bg-progress-track": "#373949",
+    // Tokens added to OpenIDEA after 0.1.59; builds that lack them ignore these.
+    "--bg-message-dialog": "var(--bg-dialog)",
+    "--bg-message-dialog-primary": "var(--accent)",
+    "--diff-conflict": "#3a3331"
   }
 }
