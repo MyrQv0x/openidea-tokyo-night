@@ -14,3 +14,7 @@ editor-scheme = "themes/tokyo-night.scheme.json"
 [[contributes.themes]]
 path = "themes/tokyo-night-storm.theme.json"
 editor-scheme = "themes/tokyo-night-storm.scheme.json"
+
+[[contributes.themes]]
+path = "themes/tokyo-night-light.theme.json"
+editor-scheme = "themes/tokyo-night-light.scheme.json"
