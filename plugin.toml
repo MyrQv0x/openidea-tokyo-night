@@ -1,0 +1,12 @@
+id = "myrqv0x.tokyo-night"
+name = "Tokyo Night"
+version = "0.1.0"
+description = "A port of enkia's Tokyo Night theme: dark, Storm and Light."
+authors = ["MyrQv0x"]
+license = "MIT"
+categories = ["themes"]
+engines.openidea = "^1.0"
+
+[[contributes.themes]]
+path = "themes/tokyo-night.theme.json"
+editor-scheme = "themes/tokyo-night.scheme.json"
