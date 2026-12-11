@@ -5,7 +5,8 @@ description = "A port of enkia's Tokyo Night theme: dark, Storm and Light."
 authors = ["MyrQv0x"]
 license = "MIT"
 categories = ["themes"]
-engines.openidea = "^1.0"
+icon = "icon.svg"
+engines.openidea = "^1.2"
 
 [[contributes.themes]]
 path = "themes/tokyo-night.theme.json"
