@@ -31,11 +31,11 @@ The colours come from the upstream `colors` and `tokenColors`, mapped to OpenIDE
   the editor background.
 - **Light is light.** Upstream's Light file says `"type": "dark"`. Here `kind` is `light`.
 - **Accent.** `--accent` is upstream's tab blue, lightened to 3:1 against the dark surfaces and 4.5:1 in Light.
-- **Not ported.** Semantic token colours, file icons and workbench features OpenIDEA has no token for. Tokens added to
-  OpenIDEA after this plugin was written use the values of the built-in base theme.
+- **Not ported.** Semantic token colours, file icons and workbench features OpenIDEA has no token for. Tokens that OpenIDEA adds after
+  this plugin was written use the values of the built-in base theme.
 
-The files in `themes/` are the source. They were generated once from upstream and are meant to be edited by hand from
-here on.
+The files in `themes/` are the source. They were generated from upstream with a script that is not part of this
+repository; edit them directly.
 
 ## Check
 
