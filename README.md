@@ -23,8 +23,9 @@ The plugin is data only: no code, no permissions.
 The colours come from the upstream `colors` and `tokenColors`, mapped to OpenIDEA's theme tokens as described in
 `plugins/themes.md` of the OpenIDEA repository. A few things had to change:
 
-- **Contrast.** Text and status colours are lifted just enough to reach 4.5:1 on OpenIDEA's surfaces (3:1 for comments
-  and other soft syntax). Upstream's dim UI greys and comments were the main ones. The secondary, muted and subtle text
+- **Contrast.** Text and status colours are lifted just enough to reach 4.5:1 on OpenIDEA's surfaces (3:1 for soft
+  syntax such as annotations). Upstream's dim UI greys were the main ones. Comments keep upstream's colour, which is
+  2.5:1 in Night, 2.7:1 in Storm and 2.8:1 in Light on the editor background. The secondary, muted and subtle text
   colours are three steps of the editor foreground instead of upstream's greys.
 - **Selection, hover and search matches.** Where upstream's colour is nearly the same as the surface behind it, a
   visible one is derived from the accent. This matters most in the Light theme, where upstream's list selection equals
